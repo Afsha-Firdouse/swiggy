@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Swiggy Clone</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="center-head">
+ 
+  <!-- Navbar -->
+  <nav class="navbar">
+    <!-- Left Logo + Location -->
+    <div class="nav-left">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Swiggy_logo.png" alt="Swiggy Logo" class="logo">
+      <div class="location">
+        <span class="location-title">Other</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+
+    <!-- Right Menu -->
+    <ul class="nav-right">
+      <li><i class="fas fa-briefcase"></i> Swiggy Corporate</li>
+      <li><i class="fas fa-search"></i> Search</li>
+      <li>
+        <i class="fas fa-percent"></i> Offers 
+        <span class="new-badge">NEW</span>
+      </li>
+      <li><i class="fas fa-life-ring"></i> Help</li>
+      <li><i class="fas fa-user"></i> Sign In</li>
+      <li><i class="fas fa-shopping-bag"></i> Cart <span class="cart-count">0</span></li>
+    </ul>
+
+
+
+  </header>
+
+  <section class="food-section">
+    <h2>What's on your mind?</h2>
+    <div class="food-carousel">
+      <a href="https://www.swiggy.com/search?query=Biryani" class="food-item">
+        <img src="https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg" alt="Biryani">
+        <p>Biryani</p>
+      </a>
+      <a href="https://www.swiggy.com/search?query=Pizza" class="food-item">
+        <img src="https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg" alt="Pizza">
+        <p>Pizzas</p>
+      </a>
+      <a href="https://www.swiggy.com/search?query=Cake" class="food-item">
+        <img src="https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg" alt="Cake">
+        <p>Cakes</p>
+      </a>
+      <a href="https://www.swiggy.com/search?query=Chole%20Bhature" class="food-item">
+        <img src="https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg" alt="Chole Bhature">
+        <p>Chole Bhature</p>
+      </a>
+      <a href="https://www.swiggy.com/search?query=Paratha" class="food-item">
+        <img src="https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg" alt="Paratha">
+        <p>Paratha</p>
+      </a>
+      <a href="https://www.swiggy.com/search?query=Chinese" class="food-item">
+        <img src="https://www.themealdb.com/images/media/meals/1529446352.jpg" alt="Chinese">
+        <p>Chinese</p>
+      </a>
+      <a href="https://www.swiggy.com/search?query=Noodles" class="food-item">
+        <img src="https://www.themealdb.com/images/media/meals/wqqvyq1511179730.jpg" alt="Noodles">
+        <p>Noodles</p>
+            <a href="https://www.swiggy.com/search?query=Cakes" class="food-item">
+        <img src="https://i.postimg.cc/HLSsrzKs/Screenshot-2025-09-13-152354.png" alt="Cake">
+        <p>Cakes</p>
+      </a>
+      </a>
+    </div>
+  </section>
+
+
+  <section class="hero">
+    <h1>Order Food Online from Your Favorite Restaurants</h1>
+    <input type="text" placeholder="Enter your delivery location" id="location-input" />
+    <button id="search-btn">Search</button>
+  </section>
+
+  <section class="restaurant-chains">
+    <h2>Top restaurant chains in Hyderabad</h2>
+    <div class="card-container">
+      
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-img">
+          <img src="https://i.postimg.cc/7h8GmXNM/Screenshot-2025-09-13-151149.png" alt="Adil Hotel">
+        </div>
+        <div class="card-content">
+          <h3>Adil Hotel</h3>
+          <p class="rating">⭐ 4.4 • 50-60 mins</p>
+          <p class="cuisine">Biryani, Tandoor</p>
+          <p class="location">Chhindwara Locality</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="card-img">
+          <img src="https://i.postimg.cc/XYJfZH1p/Screenshot-2025-09-13-151923.png" alt="Bakery World">
+          <span class="offer">ITEMS AT ₹99</span>
+        </div>
+        <div class="card-content">
+          <h3>Bakery World</h3>
+          <p class="rating">⭐ 4.2 • 45-50 mins</p>
+          <p class="cuisine">Bakery, Ice Cream, Snacks</p>
+          <p class="location">Parasia Road</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="card-img">
+          <img src="https://i.postimg.cc/rwK4ydz4/Screenshot-2025-09-13-152032.png" alt="Hotel Sai Nath">
+          <span class="offer">₹175 OFF ABOVE ₹699</span>
+        </div>
+        <div class="card-content">
+          <h3>Hotel Sai Nath & Sai Restaurant</h3>
+          <p class="rating">⭐ 4.2 • 40-45 mins</p>
+          <p class="cuisine">North Indian, Chinese</p>
+          <p class="location">Chhindwara Locality</p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <div class="card-img">
+          <img src="https://i.postimg.cc/Gtm2MNyD/Screenshot-2025-09-13-152232.png" alt="Gupta Bhojnalay">
+          <span class="offer">₹100 OFF ABOVE ₹999</span>
+        </div>
+        <div class="card-content">
+          <h3>Gupta Bhojnalay</h3>
+          <p class="rating">⭐ 4.0 • 55-65 mins</p>
+          <p class="cuisine">Fast Food, Indian, Beverages</p>
+          <p class="location">Chhindwara Locality</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+    <section class="restaurant-section">
+    <h2>Restaurants with online food delivery in Hyderabad</h2>
+    <div class="filters">
+      <button class="filter-btn">Filter</button>
+      <button class="filter-btn">Sort By ▼</button>
+      <button class="filter-btn">Ratings 4.0+</button>
+      <button class="filter-btn">Pure Veg</button>
+      <button class="filter-btn">Offers</button>
+      <button class="filter-btn">Rs. 300–Rs. 600</button>
+      <button class="filter-btn">Less than Rs. 300</button>
+    </div>
+  </section>
+
+  <section class="restaurant-list" id="restaurant-list">
+    <!-- Restaurants will be rendered here dynamically -->
+  </section>
+   <section class="cuisine-section">
+    <h2>Best Cuisines Near Me</h2>
+    <div class="cuisine-grid">
+      <a href="#" class="cuisine-btn">Chinese Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">South Indian Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Indian Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Kerala Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Korean Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">North Indian Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Seafood Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Bengali Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Punjabi Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Italian Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn">Andhra Restaurant Near Me</a>
+      <a href="#" class="cuisine-btn show-more">Show More ⌄</a>
+    </div>
+  </section>
+
+  <section class="cuisine-section">
+    <h2>Explore Every Restaurants Near Me</h2>
+    <div class="cuisine-grid">
+      <a href="#" class="cuisine-btn">Explore Restaurants Near Me</a>
+      <a href="#" class="cuisine-btn">Explore Top Rated Restaurants Near Me</a>
+    </div>
+  </section>
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="app-download">
+      <p>For better experience, download the Swiggy app now</p>
+      <div class="app-links">
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play"></a>
+        <a href="#"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store"></a>
+      </div>
+    </div>
+
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/13/Swiggy_logo.png" alt="Swiggy Logo">
+        <p>© 2025 Swiggy Limited</p>
+      </div>
+
+      <div class="footer-columns">
+        <!-- Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Swiggy Corporate</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Swiggy One</a></li>
+            <li><a href="#">Swiggy Instamart</a></li>
+            <li><a href="#">Swiggy Dineout</a></li>
+            <li><a href="#">Swiggy Genie</a></li>
+            <li><a href="#">Minis</a></li>
+            <li><a href="#">Pyng</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+          <h4>Contact us</h4>
+          <ul>
+            <li><a href="#">Help & Support</a></li>
+            <li><a href="#">Partner with us</a></li>
+            <li><a href="#">Ride with us</a></li>
+          </ul>
+        </div>
+
+        <!-- Available -->
+        <div class="footer-col">
+          <h4>Available in:</h4>
+          <ul>
+            <li><a href="#">Bangalore</a></li>
+            <li><a href="#">Gurgaon</a></li>
+            <li><a href="#">Hyderabad</a></li>
+            <li><a href="#">Delhi</a></li>
+            <li><a href="#">Mumbai</a></li>
+            <li><a href="#">Pune</a></li>
+          </ul>
+          <select id="citySelect">
+            <option>679 cities</option>
+          </select>
+        </div>
+
+        <!-- Life at Swiggy -->
+        <div class="footer-col">
+          <h4>Life at Swiggy</h4>
+          <ul>
+            <li><a href="#">Explore with Swiggy</a></li>
+            <li><a href="#">Swiggy News</a></li>
+            <li><a href="#">Snackables</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-col">
+          <h4>Social Links</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
